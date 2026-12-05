@@ -19,14 +19,25 @@ until the screen went dark.
 In the morning I deleted it.
 Clean. Grown-up. Gone.
 
-But my keyboard had learned it by heart.
-Now every time I type your name
-it offers the words back, in order:
-sorry. stay. please.
+But my keyboard had memorized it
+the way a dog memorizes the sound
+of one particular car.
 
-I never sent the message.
-It is sending itself anyway,
-three words at a time.
+Now it offers the words back everywhere.
+Sorry - when I answer my boss.
+Stay - when a friend asks about Friday.
+Please - on the grocery list,
+between the milk and the eggs.
+
+Every day I delete them again,
+one ambush at a time.
+
+I never sent that message.
+My phone is sending it anyway -
+to my boss, my brother, the grocery list -
+three words at a time,
+to everyone in my life
+except the one they were for.
 """
 
 
