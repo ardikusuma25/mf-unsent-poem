@@ -44,12 +44,16 @@ except the one they were for.
 LIMIT = 1000  # the contest's character cap for the poem
 
 
-def main() -> None:
-    if len(POEM) > LIMIT:
-        raise SystemExit(f"poem is {len(POEM)} chars, limit is {LIMIT}")
+def write_entry() -> None:
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out.mkdir(parents=True, exist_ok=True)
     (out / "entry.txt").write_text(POEM, encoding="utf-8")
+
+
+def main() -> None:
+    if len(POEM) > LIMIT:
+        raise SystemExit(f"poem is {len(POEM)} chars, limit is {LIMIT}")
+    write_entry()
     print(POEM)
 
 
