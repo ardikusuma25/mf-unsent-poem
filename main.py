@@ -11,13 +11,13 @@ phone keyboard learned it, and keeps offering the words back.
 import os
 from pathlib import Path
 
-POEM = """I typed it at 2 a.m. -
+POEM = """I typed it at 2 a.m., the night the boxes
+stood taped in the hall -
 all of it: the sorry, the stay, the please -
 then held my thumb above the arrow
 until the screen went dark.
 
 In the morning I deleted it.
-Clean. Grown-up. Gone.
 
 But my keyboard had memorized it
 the way a dog memorizes the sound
@@ -28,14 +28,18 @@ Sorry - when I answer my boss.
 Stay - when a friend asks about Friday.
 Please - on the grocery list,
 between the milk and the eggs.
+And some nights it offers your name
+in the middle of anything I type -
+helpful, the way a friend is helpful
+who doesn't know.
 
 Every day I delete them again,
 one ambush at a time.
 
 I never sent that message.
 My phone is sending it anyway -
-to my boss, my brother, the grocery list -
 three words at a time,
+to my boss, my brother, the grocery list,
 to everyone in my life
 except the one they were for.
 """

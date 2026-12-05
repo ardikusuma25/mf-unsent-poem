@@ -35,3 +35,20 @@ borrows their strengths: more room (682 characters), concrete
 scenes, and an ending that lands the ache instead of the joke.
 The round-1 entry is pinned with the site's final command, so
 this revision can only help the counted entry, not hurt it.
+
+## Revision basis (round 2)
+Round 2 judged the pinned round-1 entry (the site counts only the
+final pick): it placed #705 of 2,164, score 445,597 — down from
+#508. The ten entries around it (#700–#710, scores
+444,071–446,642, read live from the round board) share a pattern:
+one concrete domestic object held through the poem, the unsent
+words quoted, feeling shown through objects and actions, 365–873
+characters. This second revision (829 characters) keeps the
+keyboard device — still absent from every neighbour — and fixes
+the two gaps the board exposed: the night now has a specific
+occasion (the boxes taped in the hall, someone moving out), the
+glib summary line is gone, and the conceit gains a scene — some
+nights the keyboard offers her name in the middle of anything
+being typed. The closing turn is unchanged. After submission this
+entry is pinned as the final pick by the owner's decision, since
+the older entry has now measured twice and declined both times.
