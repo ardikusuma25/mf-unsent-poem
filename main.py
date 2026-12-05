@@ -30,7 +30,12 @@ three words at a time.
 """
 
 
+LIMIT = 1000  # the contest's character cap for the poem
+
+
 def main() -> None:
+    if len(POEM) > LIMIT:
+        raise SystemExit(f"poem is {len(POEM)} chars, limit is {LIMIT}")
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out.mkdir(parents=True, exist_ok=True)
     (out / "entry.txt").write_text(POEM, encoding="utf-8")
